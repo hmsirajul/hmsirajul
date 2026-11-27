@@ -1,24 +1,175 @@
-<h1 align="center">Hi 👋, I'm Md Sirajul Islam</h1>
-<h3 align="center"> I am passionate about Software engineering and problem solving</h3>
 
-- 🔭 I’m currently working on **improving problem solving skills**
+<!-- ================= PROFILE HEADER ================= -->
 
-- 📫 How to reach me **msirajulislam637@gmail.com**
+<h1 align="center">Hi 👋, I'm Md. Sirajul Islam</h1>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/md sirajul islam" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="md sirajul islam" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/md sirajul islam" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="md sirajul islam" height="30" width="40" /></a>
-<a href="https://kaggle.com/python75" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="python75" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/sirajul75" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="sirajul75" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/sirajul75" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="sirajul75" height="30" width="40" /></a>
+<h3 align="center">
+  Software Engineering Enthusiast | Developer | Problem Solver
+</h3>
+
+<p align="center">
+  Computer Science and Engineering undergraduate at
+  Bangladesh University of Business and Technology (BUBT).
+  Passionate about building practical software solutions,
+  developing mobile applications, and solving real-world problems.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Software+Engineering+Enthusiast;Mobile+Application+Developer;Full-Stack+Development+Learner;Competitive+Programming+Enthusiast" alt="Typing SVG" />
+</p>
 
+<p align="center">
+  <a href="mailto:msirajulislam637@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-blue?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/hmsirajul">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
-<!---
-hmsirajul/hmsirajul is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+---
+
+<!-- ================= ABOUT ME ================= -->
+
+## 👨‍💻 About Me
+
+- 🎓 Pursuing a **B.Sc. in Computer Science & Engineering** at BUBT.
+- 📅 Expected Graduation: **December 2026**.
+- 💻 Interested in Software Engineering, Mobile App Development, and Full-Stack Development.
+- 🧠 Improving my problem-solving and competitive programming skills.
+- 🚀 Building practical projects to strengthen my software development experience.
+- 🎨 Also experienced in graphic design, UI/UX, and visual communication.
+- 🌱 Currently expanding my knowledge of modern development technologies.
+- 📫 Reach me at: **msirajulislam637@gmail.com**
+
+---
+
+<!-- ================= TECH STACK ================= -->
+
+## 🛠️ Languages, Frameworks & Tools
+
+### Programming Languages
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,dart,js,ts" />
+</p>
+
+### Development Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter,react,reactnative,nodejs,html,css,tailwind" />
+</p>
+
+### Database & Backend
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase" />
+</p>
+
+### Development Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman,linux,figma" />
+</p>
+
+### Design & Productivity
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=photoshop,illustrator,xd" />
+</p>
+
+---
+
+<!-- ================= PROJECTS ================= -->
+
+## 🚀 Featured Projects
+
+Here are some of the projects I have worked on during my academic and development journey.
+
+| Project | Description | Technologies |
+|---|---|---|
+| **Mobile Motion Tracker** | Mobile application focused on motion and activity tracking. | React Native, Expo, Firebase |
+| **FitTrack+** | Fitness and health tracking web application. | MERN Stack |
+| **Medical Store Management System** | Desktop-based medical store management solution. | Java, MySQL |
+| **Campus Connect** | Book-sharing platform for university students. | Web Technologies |
+| **HepaVision AI** | AI-based liver cirrhosis detection research project. | AI, Machine Learning |
+
+---
+
+<!-- ================= ACHIEVEMENTS ================= -->
+
+## 🏆 Achievements & Recognition
+
+- 🥇 **WYSII 2026 – Gold Medalist**, International Innovation Competition.
+- 🏅 **Top 5 / 3rd Position** – WYSII 2026.
+- 🌟 **Panel's Choice Award** – WYSII 2026.
+- 🏆 **Campus Champion – Hult Prize at BUBT 2026**.
+- 🥇 **Innovation Spark 1.0 (2025)** – Gold Medal and Best Award.
+- 🥉 **Innovation World Cup Bangladesh 2026** – 3rd Position.
+- 💻 **ICPC Regional Participant**.
+
+---
+
+<!-- ================= GITHUB STATISTICS ================= -->
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=hmsirajul&show_icons=true&theme=transparent&hide_border=true&title_color=2F81F7&icon_color=2F81F7&text_color=8B949E&rank_icon=github" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hmsirajul&layout=compact&theme=transparent&hide_border=true&title_color=2F81F7&text_color=8B949E" />
+</p>
+
+---
+
+<!-- ================= CONTRIBUTION STREAK ================= -->
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=hmsirajul&theme=transparent&hide_border=true&ring=FF9800&fire=FF9800&currStreakLabel=FF9800" alt="GitHub Streak" />
+</p>
+
+---
+
+<!-- ================= CONTRIBUTION GRAPH ================= -->
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hmsirajul&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
+</p>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+## 🚀 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/hmsirajul">
+    <img src="https://skillicons.dev/icons?i=github" width="45" />
+  </a>
+  <a href="https://www.linkedin.com/" >
+    <img src="https://skillicons.dev/icons?i=linkedin" width="45" />
+  </a>
+  <a href="https://www.codeforces.com/profile/sirajul75">
+    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/codeforces.svg" width="45" />
+  </a>
+  <a href="https://www.codechef.com/users/sirajul75">
+    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/codechef.svg" width="45" />
+  </a>
+  <a href="https://www.kaggle.com/python75">
+    <img src="https://skillicons.dev/icons?i=kaggle" width="45" />
+  </a>
+  <a href="mailto:msirajulislam637@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="45" />
+  </a>
+</p>
+
+<p align="center">
+  <b>Building Software. Solving Problems. Creating Impact.</b>
+</p>
+
+<p align="center">
+  <i>Thanks for visiting my GitHub profile! ⭐</i>
+</p>
