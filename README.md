@@ -1,5 +1,3 @@
-# 👋 Hi, I'm Md. Sirajul Islam
-
 <h1 align="center">Hi 👋, I'm Md. Sirajul Islam</h1>
 
 <h3 align="center">
@@ -131,20 +129,6 @@
     alt="Most Used Languages"
     height="160"
   />
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <a href="https://github.com/hmsirajul">
-    <img
-      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hmsirajul&bg_color=ffffff&color=24292e&line=2F81F7&point=2F81F7&area=true&hide_border=true&custom_title=Md.%20Sirajul%20Islam's%20GitHub%20Activity"
-      alt="Md. Sirajul Islam's GitHub Contribution Graph"
-      width="100%"
-    />
-  </a>
 </p>
 
 ---
