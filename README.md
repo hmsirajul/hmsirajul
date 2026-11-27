@@ -29,20 +29,6 @@
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
-
-## 👨‍💻 About Me
-
-- 🎓 Pursuing a **B.Sc. in Computer Science & Engineering** at BUBT.
-- 📅 Expected Graduation: **December 2026**.
-- 💻 Interested in Software Engineering, Mobile App Development, and Full-Stack Development.
-- 🧠 Improving my problem-solving and competitive programming skills.
-- 🚀 Building practical projects to strengthen my software development experience.
-- 🎨 Also experienced in graphic design, UI/UX, and visual communication.
-- 🌱 Currently expanding my knowledge of modern development technologies.
-- 📫 Reach me at: **msirajulislam637@gmail.com**
-
----
 
 <!-- ================= TECH STACK ================= -->
 
@@ -72,11 +58,6 @@
   <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman,linux,figma" />
 </p>
 
-### Design & Productivity
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=photoshop,illustrator,xd" />
-</p>
 
 ---
 
@@ -96,19 +77,6 @@ Here are some of the projects I have worked on during my academic and developmen
 
 ---
 
-<!-- ================= ACHIEVEMENTS ================= -->
-
-## 🏆 Achievements & Recognition
-
-- 🥇 **WYSII 2026 – Gold Medalist**, International Innovation Competition.
-- 🏅 **Top 5 / 3rd Position** – WYSII 2026.
-- 🌟 **Panel's Choice Award** – WYSII 2026.
-- 🏆 **Campus Champion – Hult Prize at BUBT 2026**.
-- 🥇 **Innovation Spark 1.0 (2025)** – Gold Medal and Best Award.
-- 🥉 **Innovation World Cup Bangladesh 2026** – 3rd Position.
-- 💻 **ICPC Regional Participant**.
-
----
 
 <!-- ================= GITHUB STATISTICS ================= -->
 
@@ -136,10 +104,17 @@ Here are some of the projects I have worked on during my academic and developmen
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hmsirajul&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Graph" />
+  <a href="https://github.com/hmsirajul">
+    <img
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=hmsirajul&bg_color=ffffff&color=24292e&line=2F81F7&point=2F81F7&area=true&hide_border=true&custom_title=Md.%20Sirajul%20Islam's%20GitHub%20Activity"
+      alt="Md. Sirajul Islam's GitHub Contribution Graph"
+      width="100%"
+    />
+  </a>
 </p>
 
 ---
+
 
 <!-- ================= CONNECT ================= -->
 
