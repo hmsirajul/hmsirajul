@@ -165,7 +165,3 @@
 </p>
 
 ---
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=hmsirajul&label=Profile%20Views&color=2F81F7&style=flat" alt="Profile Views"/>
-</p>
