@@ -61,23 +61,6 @@
 
 ---
 
-<!-- ================= PROJECTS ================= -->
-
-## 🚀 Featured Projects
-
-Here are some of the projects I have worked on during my academic and development journey.
-
-| Project | Description | Technologies |
-|---|---|---|
-| **Mobile Motion Tracker** | Mobile application focused on motion and activity tracking. | React Native, Expo, Firebase |
-| **FitTrack+** | Fitness and health tracking web application. | MERN Stack |
-| **Medical Store Management System** | Desktop-based medical store management solution. | Java, MySQL |
-| **Campus Connect** | Book-sharing platform for university students. | Web Technologies |
-| **HepaVision AI** | AI-based liver cirrhosis detection research project. | AI, Machine Learning |
-
----
-
-
 <!-- ================= GITHUB STATISTICS ================= -->
 
 ## 📊 GitHub Statistics
